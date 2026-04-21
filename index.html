@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Event Manager App</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .btn {
+            padding: 15px 25px;
+            font-size: 18px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .content {
+            text-align: left;
+            margin-top: 40px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Title -->
+    <h1>📱 Campus Event Manager</h1>
+    <p>Click below to download the app</p>
+
+    <!-- Download Button -->
+    <a href="campus-event-manager.apk" download>
+        <button class="btn">Download APK</button>
+    </a>
+
+    <!-- Description Section -->
+    <div class="content">
+
+        <h2>Campus Event Equipment Booking System</h2>
+
+        <p>
+            This Android application is designed to simplify the process of booking college event equipment 
+            such as projectors, microphones, and speakers. It provides an intuitive interface for students 
+            and organizers to view available equipment, make reservations, and track their bookings efficiently.
+        </p>
+
+        <h3>🚀 Key Features</h3>
+        <ul>
+            <li><b>RecyclerView Display:</b> Shows a dynamic list of available equipment with name, location, and booking date.</li>
+            <li><b>Interactive Booking:</b> Users can select equipment and confirm reservations via a dialog box.</li>
+            <li><b>Notification System:</b> Sends a confirmation notification once a booking request is submitted.</li>
+            <li><b>Action Bar Navigation:</b> Includes options like Available Equipment, Booked Equipment, and My Reservations.</li>
+            <li><b>Snackbar Feedback:</b> Displays a success message anchored to the Reserve button after booking.</li>
+            <li><b>Responsive UI:</b> Supports orientation changes while maintaining the equipment list state.</li>
+        </ul>
+
+        <h3>🛠️ Technical Implementation</h3>
+        <ul>
+            <li><b>ArrayAdapter:</b> Used for managing equipment categories.</li>
+            <li><b>BaseAdapter:</b> Used for creating customized equipment display cards.</li>
+            <li><b>RecyclerView:</b> Efficient handling of large datasets.</li>
+            <li><b>Dialog Box:</b> Confirms user actions before booking.</li>
+            <li><b>Snackbar & Notifications:</b> Enhances user interaction and feedback.</li>
+        </ul>
+
+        <h3>🎯 Objective</h3>
+        <p>
+            The goal of this application is to digitize and streamline the equipment booking process 
+            within a college campus, reducing manual effort and improving accessibility for students 
+            and event organizers.
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
